@@ -1,4 +1,3 @@
-# Day 01
 ## Two Sum
 arr 내부 숫자를 더해서 target과 같은 index array를 return하는 문제,
 초반에 났던 버그가 [3,2,4] target==6 일때 [0,0]을 return 하는 버그가 나서 
